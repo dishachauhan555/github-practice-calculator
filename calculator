@@ -1,0 +1,13 @@
+#!/bin/bash
+
+###########################
+# Author: Disha
+# Date: 30/12/25
+#
+# This script calculators the numbers
+#
+# Version: v1
+##########################
+
+
+echo "3+4"
